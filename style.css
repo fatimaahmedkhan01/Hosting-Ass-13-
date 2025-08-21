@@ -1,0 +1,513 @@
+nav{
+    background-color: white;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    height: 45px;
+}
+
+.logo {
+    width: 15px;
+    position: absolute;
+    top: 13px;
+    left: 260px;
+}
+/* https://www.apple.com/v/home/cg/images/heroes/bts-2025/hero_bts_2025__kjxalx8t7ia2_mediumtall.jpg */
+
+.navlink {
+    font-size: 13px;
+    text-decoration: none;
+    color: black;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.search {
+    width: 30px;
+    position: absolute;
+    top: 10px;
+    left: 1170px;
+}
+
+.bag {
+    width: 25px;
+    position: absolute;
+    top: 13px;
+    left: 1220px;
+}
+
+.one {
+    position: absolute;
+    top: 45px;
+    left: 0%;
+    width: 100%;
+    height: 640px;
+    background-image: linear-gradient(rgb(211, 230, 255), white), none;
+}
+
+.h1 {
+    text-align: center;
+    font-size: 52px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.color {
+    position: absolute;
+    top: 90px;
+    left: 660px;
+    font-size: 30px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.performance {
+    position: absolute;
+    top: 120px;
+    left: 560px;
+    font-size: 30px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.buttona {
+    color: white;
+    background-color: royalblue;
+    font-size: 17px;
+    border-radius: 25px;
+    border: none;
+    position: absolute;
+    top: 210px;
+    left: 650px;
+    width: 140px;
+    height: 40px;
+}
+
+.buttonb {
+    background-color: none;
+    font-size: 17px;
+    border-radius: 25px;
+    color: royalblue;
+    border-color: royalblue;
+    position: absolute;
+    top: 210px;
+    left: 820px;
+    width: 80px;
+    height: 40px;
+}
+
+.buttonb:hover {
+    color: white;
+    background-color: royalblue;
+    border: none;
+}
+
+.macbook {
+    position: absolute;
+    top: 290px;
+    left: 490px;
+    width: 555px;
+}
+
+.text {
+    background: linear-gradient(to right, royalblue, purple, red, orange);
+    background-clip: text;
+    -webkit-background-clip: text;
+    /* Clips background to text */
+    -webkit-text-fill-color: transparent;
+    position: absolute;
+    top: 590px;
+    left: 640px;
+    font-size: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.two {
+    background-image: url(https://www.apple.com/v/home/cg/images/heroes/bts-2025/hero_bts_2025__kjxalx8t7ia2_mediumtall.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: absolute;
+    top: 700px;
+    left: 0;
+    height: 770px;
+    width: 100%;
+} 
+.buy{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 45px;
+    font-weight: bold;
+    color: white;
+    background-color: rgb(52, 103, 255);
+    width: 250px;
+    padding: 25px;
+    border-radius: 40px;
+    position:absolute;
+    top:50px;
+    left:630px;
+}
+.tilt-img{
+    z-index: 1;
+    position: absolute;
+    top: 50px;
+    left: 835px;
+    width: 170px;
+    transform: rotate(8deg);
+}
+.tilt-ipad{
+    position: absolute;
+    top: 150px;
+    left: 860px;
+    width: 110px;
+    transform: rotate(-8deg);
+}
+.savings{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    background-color: rgb(52, 103, 255);
+    width: 240px;
+    padding: 10px;
+    padding-left: 25px;
+    border-radius: 30px;
+    position:absolute;
+    top:290px;
+    left:645px;
+}
+.airpods{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 45px;
+    font-weight: bold;
+    color: white;
+    background-color: rgb(52, 103, 255);
+    width: 250px;
+    padding: 25px;
+    border-radius: 40px;
+    position:absolute;
+    top:330px;
+    left:630px;
+}
+.emoji{
+    width:50px;
+    position: absolute;
+    top:353px;
+    left: 618px;
+}
+.shop{
+    height: 45px;
+    width: 90px;
+    font-size: 18px;
+    border-radius: 30px;
+    color: rgb(52, 103, 255);
+    border-color: rgb(52, 103, 255);
+    background-color: white;
+    position: absolute;
+    top: 660px;
+    left: 735px;
+}
+.shop:hover{
+    color: white;
+    background-color: rgb(52, 103, 255);
+}
+.three{
+    width: 100%; 
+    height: 717px;
+    background-color: rgb(243, 243, 243);
+    position: absolute;
+    top: 1485px;
+    left: 0px;
+}
+.iphone{
+    font-size: 55px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+.family{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 28px;
+    position: absolute;
+    top: 80px;
+    left: 600px;
+}
+.more{
+    height: 45px;
+    width: 130px;
+    background-color: rgb(52, 103, 255);
+    color: white;
+    font-size: 17px;
+    border-color: rgb(52, 103, 255);
+    border-radius:30px;
+    position: absolute;
+    top: 155px;
+    left: 620px;
+}
+.sp{
+    height: 45px;
+    width: 140px;
+    background-color: rgb(243, 243, 243);
+    color: rgb(52, 103, 255);
+    font-size: 17px;
+    border-color: rgb(52, 103, 255);
+    border-radius:30px;
+    position: absolute;
+    top: 155px;
+    left: 770px;
+}
+.sp:hover{
+    background-color:rgb(52, 103, 255) ;
+    color: white;
+}
+.p{
+    background: linear-gradient(to right, royalblue, purple, red, orange);
+    background-clip: text;
+    -webkit-background-clip: text;
+    /* Clips background to text */
+    -webkit-text-fill-color: transparent;
+    position: absolute;
+    top: 210px;
+    left: 640px;
+    font-size: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.pic{
+    width:830px;
+    position: absolute;
+    top: 250px;
+    left: 350px;
+}
+.four{
+    color: white;
+    margin: 15px;
+    width: 49%;
+    height: 524px;
+    position: absolute;
+    top:2201px ;
+    left: 0px;
+    background-color: black;
+}
+.five{
+    background-image: url(https://images.unsplash.com/photo-1570101945621-945409a6370f?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8bWFuJTIwb24lMjBwaG9uZXxlbnwwfHwwfHx8MA%3D%3D);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+    margin: 15px;
+    width: 49%;
+    height: 524px;
+    position: absolute;
+    top:2201px ;
+    left: 50%;
+    background-color: black;
+}
+.iphone2{
+    font-size: 35px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.iphone3{
+    font-size: 35px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.family2{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 23px;
+}
+.more2{
+    height: 35px;
+    width: 110px;
+    background-color: rgb(52, 103, 255);
+    color: white;
+    font-size: 14px;
+    border-color: rgb(52, 103, 255);
+    border-radius:30px;
+   
+}
+.sp2{
+    height: 35px;
+    width: 120px;
+    background-color: black;
+    color: rgb(52, 103, 255);
+    font-size: 14px;
+    border-color: rgb(52, 103, 255);
+    border-radius:30px;
+}
+.p2{
+    background: linear-gradient(to right, royalblue, purple, red, orange);
+    background-clip: text;
+    -webkit-background-clip: text;
+    /* Clips background to text */
+    -webkit-text-fill-color: transparent;
+    font-size: 17px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.family3{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 23px;
+}
+.more3{
+    height: 35px;
+    width: 110px;
+    background-color: white;
+    color: black;
+    font-size: 14px;
+    border-color: white;
+    border-radius:30px;
+}
+.sp3{
+    height: 35px;
+    width: 120px;
+    background-color: black;
+    color: white;
+    font-size: 14px;
+    border-color:black;
+    border-radius:30px;
+}
+.sp3:hover{
+    border-color: white;
+    background-color: white;
+    color: black;
+}
+.sp2:hover{
+    background-color: rgb(52, 103, 255);
+    color: white;
+}
+.iphone4{
+    font-size: 35px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.family4{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 23px;
+}
+.more4{
+    height: 35px;
+    width: 110px;
+    background-color: rgb(52, 103, 255);
+    color: white;
+    font-size: 14px;
+    border-color: rgb(52, 103, 255);
+    border-radius:30px;
+   
+}
+.sp4{
+    height: 35px;
+    width: 60px;
+    background-color: black;
+    color: rgb(52, 103, 255);
+    font-size: 14px;
+    border-color: rgb(52, 103, 255);
+    border-radius:30px;
+}
+.sp4:hover{
+    color: white;
+    border-color: rgb(52, 103, 255);
+    background-color: rgb(52, 103, 255);
+}
+.six{
+    background-image: url(https://www.apple.com/v/airpods-pro/n/images/hearing-health/hero/hearing-hero_startframe__f8es0fmuxgq6_large.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+    margin: 15px;
+    width: 49%;
+    height: 524px;
+    position: absolute;
+    top:2740px ;
+    left: 0px;
+}
+.seven{
+    background-image: url(Apple-Watch-Series-10-hero-240909_big.jpg.large-fotor-bg-remover-20250816203749.png);
+    background-repeat: no-repeat;
+    background-size: 750px 350px;
+    color: black;
+    margin: 15px;
+    width: 49%;
+    height: 524px;
+    position: absolute;
+    top:2740px ;
+    left: 50%;
+}
+.iphone5{
+    font-size: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.family5{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 23px;
+}
+.more5{
+    font-weight: lighter;
+    height: 35px;
+    width: 110px;
+    background-color: rgb(52, 103, 255);
+    color: white;
+    font-size: 14px;
+    border-color: rgb(52, 103, 255);
+    border-radius:30px;
+}
+.sp5{
+    height: 35px;
+    width: 60px;
+    background-color: white;
+    color: rgb(52, 103, 255);
+    font-size: 14px;
+    border-color: rgb(52, 103, 255);
+    border-radius:30px;
+}
+.sp5:hover{
+    color: white;
+    border-color: rgb(52, 103, 255);
+    background-color: rgb(52, 103, 255);
+}
+.eight{
+    width: 99%;
+    height: 830px;
+    background-image: url(https://is1-ssl.mzstatic.com/image/thumb/TFanRtmu0kIbEWBogwhNgA/1200x675.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: absolute;
+    top: 3295px;
+    left: 15px;
+}
+.stream{
+    height: 40px;
+    font-size: 18px;
+    width: 130px;
+    color: black;
+    background-color: white;
+    border-color: white;
+    border-radius: 30px;
+    position:absolute;
+    top: 750px;
+    left: 150px;
+}
+.nine{
+    background-color: rgb(16, 16, 16);
+    width: 450px;
+    height: 220px;
+}
+.ten{
+    background-image: url(download.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 450px;
+    height: 220px;
+}
+.eleven{
+    background-image: url(https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/cc/88/58/cc8858ff-e318-d96e-8a1a-a15dad8f5dbf/media-ST_GC_0157-9764864-Artwork-iOS-323746.png/419x236.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 450px;
+    height: 220px;
+}
+.twelve{
+    position: absolute;
+    top: 4450px;
+    left: 0;
+    color: gray;
+    font-size: 11px;
+    background-color: rgb(246, 246, 246);
+    width: 100%;
+    height: 1200px;
+}
